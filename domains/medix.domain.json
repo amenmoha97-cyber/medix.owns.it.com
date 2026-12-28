@@ -1,0 +1,13 @@
+{
+  "description": "MEDIX - Medical Education Platform",
+  "domain": "owns.it.com",
+  "subdomain": "medix",
+  "owner": {
+    "repo": "https://github.com/amenmoha97-cyber/medix.epnu",
+    "email": "yormail@gmail.com"
+  },
+  "record": {
+    "CNAME": "amenmoha97-cyber.github.io"
+  },
+  "proxied": false
+}
